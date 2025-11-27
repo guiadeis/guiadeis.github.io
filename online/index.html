@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
         <meta name="description" content="" />
         <meta name="author" content="" />
-        <title>Versiones - Gu&iacute;a de IS</title>
+        <title>Leer Online - Gu&iacute;a de IS</title>
         <!-- Favicon-->
         <link rel="icon" type="image/x-icon" href="/assets/favicon.png" />
         <!-- Core theme CSS (includes Bootstrap)-->
@@ -16,13 +16,26 @@
     <body>
         <!-- Responsive navbar-->
         <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="/"><img width="24px" class="me-2" src="/assets/logo.png"> Guía de IS</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="/">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="/online/">Leer Online</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/recursos/">Recursos</a></li>
+                    </ul>
+                </div>
+            </div>
         </nav>
         <!-- Page header with logo and tagline-->
         <header class="py-5 bg-light border-bottom mb-4">
             <div class="container">
                 <div class="text-center my-5">
                     <h1 class="fw-bolder mt-5">Versiones de la Gu&iacute;a de IS</h1>
-                    <p class="lead mb-0">Aqu&iacute; podr&aacute;s encontrar las versiones disponibles a leer online o descargar.</p>
+                    <p class="lead mb-0">Aqu&iacute; podr&aacute;s encontrar las versiones disponibles a leer online y descargar.</p>
                 </div>
             </div>
         </header>
@@ -35,11 +48,11 @@
                     <!-- Document version-->
                     <div class="col-md-4">
                         <div class="card mb-4">
-                            <a href="v1/inicio/"><img class="card-img-top" src="v1/banner_v1.png" alt="..." /></a>
+                            <a href="/online/v1/"><img class="card-img-top" src="/assets/banner_v1.png" alt="..." /></a>
                             <div class="card-body">
-                                <div class="small text-muted">Estado: En revisiones</div>
-                                <h2 class="card-title h4">Gu&iacute;a de IS V1</h2>
-                                <a class="btn btn-primary" href="v1/">Leer</a>
+                                <div class="small text-muted">subido el 14 de Noviembre, 2024</div>
+                                <h2 class="card-title h4">Gu&iacute;a de IS V1 (Beta)</h2>
+                                <a class="btn btn-primary" href="/online/v1/">Leer</a>
                                 <!--<a class="btn btn-secondary" href="/download/v1/" target="_blank">Descargar</a>-->
                             </div>
                         </div>
@@ -57,13 +70,5 @@
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
         <!-- Core theme JS-->
         <script src="/js/scripts.js"></script>
-        <script type="module">
-            import { GetNavbar } from "/js/navbar.js";
-
-            $(function()
-            {
-                GetNavbar('leerOnline');
-            });
-        </script>
     </body>
 </html>
