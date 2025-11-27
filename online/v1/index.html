@@ -35,8 +35,6 @@
             <div class="container">
                 <div class="text-center my-5">
                     <img class="card-img-top mt-5" style="width:50%;" src="front.png" alt="..." />
-                    <h1 class="fw-bolder mt-5">Bienvenido a la gu&iacute;a de Ingenier&iacute;a de Sistemas</h1>
-                    <p class="lead mb-0">Est&aacute;s leyendo la versi&oacute;n 1 de la gu&iacute;a.</p>
                     <a class="btn btn-secondary mt-3" target="_blank" href="https://drive.google.com/file/d/1h2TO5J3vG9gJNv42K0kD3sJAiIghoNBQ/view?usp=drive_link" target="_blank">Descargar</a>
                 </div>
             </div>
@@ -62,7 +60,7 @@
             document.addEventListener('DOMContentLoaded', () =>
             {
                 const contenedorManual = document.getElementById('content-list');
-                const urlManual = 'GuiadeIS.html';
+                const urlManual = 'guia.html';
 
                 fetch(urlManual)
                     .then(response =>
@@ -78,7 +76,6 @@
                     {
                         // Insertar el HTML del manual en el contenedor del DOM
                         contenedorManual.innerHTML = html;
-                        console.log('Manual cargado exitosamente. Los enlaces de anclaje funcionarán.');
                         
                         // Opcional: Llamar a una función para activar el desplazamiento
                         manejarAnclajeInicial();
@@ -89,24 +86,6 @@
                         contenedorManual.innerHTML = '<p style="color: red;">No se pudo cargar el manual.</p>';
                     });
             });
-
-            // Función opcional para manejar el hash si la página se carga con un anclaje
-            function manejarAnclajeInicial()
-            {
-                if (window.location.hash)
-                {
-                    // Usa setTimeout para dar tiempo al navegador a renderizar el contenido inyectado
-                    setTimeout(() =>
-                    {
-                        const hash = window.location.hash;
-                        const target = document.querySelector(hash);
-                        if (target)
-                        {
-                            target.scrollIntoView({ behavior: 'smooth' });
-                        }
-                    }, 100);
-                }
-            }
         </script>
     </body>
 </html>
